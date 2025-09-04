@@ -42,6 +42,8 @@ function App() {
                 );
                 console.log(res.data);
             });
+
+
     };
     const getManagerName = () => {
         axios.get(`https://reqres.in/api/users/2`,
